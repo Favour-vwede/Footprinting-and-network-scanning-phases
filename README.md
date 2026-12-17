@@ -1,28 +1,56 @@
 
-# Week 2: Footprinting & Network Scanning
-## Networkwalks Cybersecurity Internship
+# 🔐 NETWORKWALKS – WEEK 2
+## Footprinting and Network Scanning
 
-This repository documents my Week 2 practical exercises during the Networkwalks Cybersecurity Internship.
+**Cybersecurity Internship | Networkwalks**
 
-The projects focused on footprinting, Open-Source Intelligence (OSINT), reconnaissance, and network scanning using different cybersecurity tools.
+---
 
-The exercises helped me understand how publicly available information can be collected, analyzed, and used to build an initial picture of a target's digital footprint.
+## 📌 Project Overview
 
-## Learning Objectives
+This repository documents my Week 2 practical exercises as part of the Networkwalks Cybersecurity Internship.
+
+The project focused on footprinting, information gathering, reconnaissance, and network scanning using different cybersecurity tools available in Kali Linux.
+
+Through these exercises, I explored how publicly available information can be gathered, how digital assets can be mapped, and how devices within an authorized network can be identified.
+
+## 🎯 Project Objectives
+
+The main objectives of these exercises were to:
 
 - Understand the concept of footprinting and reconnaissance.
 - Explore different Kali Linux tools used for information gathering.
-- Understand search-engine-based footprinting using GHDB.
-- Visualize relationships between digital entities using Maltego.
-- Identify publicly indexed email addresses and hostnames using theHarvester.
-- Discover active devices on an authorized local network using Zenmap.
-- Understand the security implications of information exposure.
+- Understand Google Hacking Database (GHDB) and search-engine-based footprinting.
+- Use Maltego to visualise relationships between digital assets.
+- Explore theHarvester for gathering publicly available information.
+- Use Zenmap for network discovery and scanning.
+- Understand the importance of documenting findings.
 
-## Projects Completed
+## 🛠️ Tools Used
+
+- Kali Linux
+- WHOIS
+- WhatWeb
+- Nslookup
+- cURL
+- Wafw00f
+- DNSRecon
+- Google Hacking Database (GHDB)
+- Maltego
+- theHarvester
+- Zenmap
+
+---
+
+## ⚙️ Practical Exercises
 
 ### 1. W2-PM1: Footprinting with Multiple Kali Tools
 
-**Tools Used:**
+This exercise introduced me to different Kali Linux tools used for footprinting and information gathering.
+
+The tools helped me explore domain information, DNS records, website technologies, HTTP headers, and web application security information.
+
+**Tools explored:**
 - WHOIS
 - WhatWeb
 - Nslookup
@@ -30,126 +58,146 @@ The exercises helped me understand how publicly available information can be col
 - Wafw00f
 - DNSRecon
 
-**Activities:**
+**What I learned:**
 
-Used multiple Kali Linux tools to gather publicly available information about an authorized domain.
+I gained a better understanding of how different tools collect different types of information about a domain and its associated infrastructure.
 
-The exercise covered:
-- Domain registration information.
-- Website technology identification.
-- DNS resolution.
-- HTTP response headers.
-- Web Application Firewall identification.
-- DNS record enumeration.
+#### 📸 Screenshots
 
-**Learning Outcome:**
+<!-- Add your screenshots below -->
 
-Understood how different reconnaissance tools collect different categories of information and how these findings contribute to an organization's digital footprint.
+![WHOIS Results](screenshots/PM1/whois.png)
 
-### 2. W2-PM2: GHDB-Based Footprinting
+![WhatWeb Results](screenshots/PM1/whatweb.png)
 
-**Tool / Resource:**
-- Google Hacking Database (GHDB)
+![Nslookup Results](screenshots/PM1/nslookup.png)
 
-**Activities:**
-
-Explored search-engine-based footprinting and learned how search operators can identify publicly indexed information associated with a domain.
-
-**Learning Outcome:**
-
-Understood how search engines can reveal publicly accessible information and why organizations should regularly review their online information exposure.
-
-### 3. W2-PM3: Maltego-Based Footprinting
-
-**Tool Used:**
-- Maltego
-
-**Activities:**
-
-Explored visual link analysis and the relationships between digital entities such as domains, IP addresses, DNS records, and other publicly available information.
-
-**Learning Outcome:**
-
-Learned how Maltego organizes OSINT findings into visual relationship maps, making it easier to understand connections between digital assets.
-
-### 4. W2-PM4: theHarvester-Based Footprinting
-
-**Tool Used:**
-- theHarvester
-
-**Activities:**
-
-Explored how theHarvester collects publicly indexed information associated with a domain, including email addresses and hostnames from supported sources.
-
-**Learning Outcome:**
-
-Understood how publicly available email and hostname information contributes to an organization's digital footprint and why proper information management is important.
-
-### 5. W2-PM5: Zenmap-Based Network Scanning
-
-**Tool Used:**
-- Zenmap (Nmap GUI)
-
-**Activities:**
-
-Performed network discovery within an authorized local network environment.
-
-The exercise covered:
-- Identifying local network configuration.
-- Discovering active hosts.
-- Observing IP and MAC address information where available.
-- Exploring the network topology feature.
-- Saving the network topology for documentation.
-
-**Learning Outcome:**
-
-Developed a better understanding of network discovery, active hosts, and how network topology helps visualize connected devices.
-
-## Key Takeaways
-
-Through these practical exercises, I gained a better understanding of:
-
-- Footprinting and reconnaissance.
-- Open-Source Intelligence (OSINT).
-- DNS and web technology identification.
-- Search-engine-based information gathering.
-- Visual link analysis.
-- Email and hostname discovery.
-- Network scanning and host discovery.
-- Security risks associated with information exposure.
-
-## Tools & Technologies
-
-| Tool | Purpose |
-|---|---|
-| Kali Linux | Reconnaissance environment |
-| WHOIS | Domain information |
-| WhatWeb | Web technology identification |
-| Nslookup | DNS resolution |
-| cURL | HTTP header inspection |
-| Wafw00f | WAF identification |
-| DNSRecon | DNS enumeration |
-| GHDB | Search-engine footprinting |
-| Maltego | Visual OSINT analysis |
-| theHarvester | Email and hostname discovery |
-| Zenmap | Network scanning |
-
-## Conclusion
-
-Week 2 provided practical exposure to different information-gathering and network discovery techniques.
-
-I learned that reconnaissance is an important stage of cybersecurity because understanding what information is publicly available and what devices exist within an authorized network helps security professionals identify potential areas of exposure.
-
-This experience strengthened my understanding of how reconnaissance and network discovery contribute to security assessments.
-
-## Disclaimer
-
-All practical activities documented in this repository are intended for educational purposes and authorized security assessments only.
-
-No unauthorized access or exploitation is encouraged or supported.
+![DNSRecon Results](screenshots/PM1/dnsrecon.png)
 
 ---
 
-**Program:** Networkwalks Cybersecurity Internship  
-**Project:** Week 2 Practical Exercises  
-**Focus:** Footprinting, OSINT & Network Scanning
+### 2. W2-PM2: GHDB-Based Footprinting
+
+This exercise focused on the Google Hacking Database (GHDB) and how search engines can be used to identify publicly indexed information.
+
+I explored how search operators help narrow down search results and understand what information may be publicly exposed online.
+
+**What I learned:**
+
+I understood that information can sometimes be exposed through search engine indexing, making it important for organisations to review their publicly accessible information.
+
+#### 📸 Screenshots
+
+<!-- Add your screenshots below -->
+
+![GHDB Search](screenshots/PM2/ghdb-search.png)
+
+![GHDB Results](screenshots/PM2/ghdb-results.png)
+
+---
+
+### 3. W2-PM3: Maltego-Based Footprinting
+
+This exercise introduced me to Maltego, a tool used for visualising relationships between entities during reconnaissance.
+
+I explored how information such as domains, websites, and related digital assets can be represented in a visual link analysis.
+
+**What I learned:**
+
+I learned how Maltego helps organise gathered information and makes it easier to understand relationships between different digital entities.
+
+#### 📸 Screenshots
+
+<!-- Add your screenshots below -->
+
+![Maltego Interface](screenshots/PM3/maltego-interface.png)
+
+![Maltego Graph](screenshots/PM3/maltego-graph.png)
+
+---
+
+### 4. W2-PM4: theHarvester-Based Footprinting
+
+This exercise focused on using theHarvester to gather publicly available information associated with a domain.
+
+The exercise helped me understand how publicly indexed information, such as email addresses and hostnames, can contribute to the reconnaissance phase.
+
+**What I learned:**
+
+I gained practical exposure to OSINT and understood why organisations should be aware of the information about their digital assets that is publicly available.
+
+#### 📸 Screenshots
+
+<!-- Add your screenshots below -->
+
+![theHarvester Command](screenshots/PM4/harvester-command.png)
+
+![theHarvester Results](screenshots/PM4/harvester-results.png)
+
+---
+
+### 5. W2-PM5: Zenmap-Based Network Scanning
+
+This exercise introduced me to Zenmap, the graphical interface for Nmap.
+
+I used it to explore network discovery and identify active devices within an authorised local network.
+
+**What I learned:**
+
+I gained a better understanding of how network scanning helps identify active hosts and provides visibility into devices connected to a network.
+
+#### 📸 Screenshots
+
+<!-- Add your screenshots below -->
+
+![Zenmap Scan](screenshots/PM5/zenmap-scan.png)
+
+![Zenmap Host Results](screenshots/PM5/zenmap-hosts.png)
+
+![Network Topology](screenshots/PM5/network-topology.png)
+
+---
+
+## 📚 Key Takeaways
+
+Through these practical exercises, I learned:
+
+1. **Footprinting:** How information gathering contributes to the reconnaissance phase of cybersecurity.
+2. **Kali Linux Tools:** How different tools are used to collect and analyse information.
+3. **GHDB:** How search engines can reveal publicly indexed information.
+4. **Maltego:** How to visualise relationships between digital assets.
+5. **theHarvester:** How publicly available information can support OSINT activities.
+6. **Zenmap:** How to identify active devices on an authorised network.
+7. **Documentation:** The importance of recording findings and organising evidence.
+
+## 🔐 Security and Ethical Use
+
+All practical exercises were carried out for educational purposes and within authorised testing scope.
+
+- Only assess domains and networks that are owned or explicitly authorised for testing.
+- Do not use gathered information to access accounts or systems without permission.
+- Avoid publishing private information, credentials, or sensitive network details.
+- Handle all collected information responsibly.
+
+## 👤 Author
+
+**Favour**
+
+Cybersecurity Student | Networkwalks
+
+GitHub: https://github.com/Favour-vwede
+
+## 📂 Project Information
+
+| Field | Details |
+|---|---|
+| Programme | Cybersecurity at Networkwalks |
+| Week | 02 |
+| Batch | B084 |
+| Project | Footprinting and Network Scanning |
+| Repository | GitHub |
+
+---
+
+*Learning, practising, and improving one step at a time. 🔐*
+
