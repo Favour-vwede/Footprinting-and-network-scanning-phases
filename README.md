@@ -35,7 +35,6 @@ The main objectives of these exercises were to:
 - cURL
 - Wafw00f
 - DNSRecon
-- Google Hacking Database (GHDB)
 - Maltego
 - theHarvester
 - Zenmap
@@ -66,7 +65,7 @@ I gained a better understanding of how different tools collect different types o
 
 <!-- Add your screenshots below -->
 
-![WHOIS Results](screenshots/PM1/whois.png)
+![Wawoof Results](screenshots/PM1/KALI-WAW00F.png)
 
 ![WhatWeb Results](screenshots/PM1/whatweb.png)
 
@@ -76,27 +75,8 @@ I gained a better understanding of how different tools collect different types o
 
 ---
 
-### 2. W2-PM2: GHDB-Based Footprinting
 
-This exercise focused on the Google Hacking Database (GHDB) and how search engines can be used to identify publicly indexed information.
-
-I explored how search operators help narrow down search results and understand what information may be publicly exposed online.
-
-**What I learned:**
-
-I understood that information can sometimes be exposed through search engine indexing, making it important for organisations to review their publicly accessible information.
-
-#### 📸 Screenshots
-
-<!-- Add your screenshots below -->
-
-![GHDB Search](screenshots/PM2/ghdb-search.png)
-
-![GHDB Results](screenshots/PM2/ghdb-results.png)
-
----
-
-### 3. W2-PM3: Maltego-Based Footprinting
+### 2. W2-PM3: Maltego-Based Footprinting
 
 This exercise introduced me to Maltego, a tool used for visualising relationships between entities during reconnaissance.
 
@@ -110,13 +90,12 @@ I learned how Maltego helps organise gathered information and makes it easier to
 
 <!-- Add your screenshots below -->
 
-![Maltego Interface](screenshots/PM3/maltego-interface.png)
 
-![Maltego Graph](screenshots/PM3/maltego-graph.png)
+![Maltego Graph](screenshots/PM3/.MALTE-GO.png)
 
 ---
 
-### 4. W2-PM4: theHarvester-Based Footprinting
+### 3. W2-PM4: theHarvester-Based Footprinting
 
 This exercise focused on using theHarvester to gather publicly available information associated with a domain.
 
@@ -126,17 +105,10 @@ The exercise helped me understand how publicly indexed information, such as emai
 
 I gained practical exposure to OSINT and understood why organisations should be aware of the information about their digital assets that is publicly available.
 
-#### 📸 Screenshots
-
-<!-- Add your screenshots below -->
-
-![theHarvester Command](screenshots/PM4/harvester-command.png)
-
-![theHarvester Results](screenshots/PM4/harvester-results.png)
 
 ---
 
-### 5. W2-PM5: Zenmap-Based Network Scanning
+### 4. W2-PM5: Zenmap-Based Network Scanning
 
 This exercise introduced me to Zenmap, the graphical interface for Nmap.
 
@@ -150,11 +122,8 @@ I gained a better understanding of how network scanning helps identify active ho
 
 <!-- Add your screenshots below -->
 
-![Zenmap Scan](screenshots/PM5/zenmap-scan.png)
+![Zenmap Scan](screenshots/PM5/N-MAP.png)
 
-![Zenmap Host Results](screenshots/PM5/zenmap-hosts.png)
-
-![Network Topology](screenshots/PM5/network-topology.png)
 
 ---
 
@@ -164,7 +133,6 @@ Through these practical exercises, I learned:
 
 1. **Footprinting:** How information gathering contributes to the reconnaissance phase of cybersecurity.
 2. **Kali Linux Tools:** How different tools are used to collect and analyse information.
-3. **GHDB:** How search engines can reveal publicly indexed information.
 4. **Maltego:** How to visualise relationships between digital assets.
 5. **theHarvester:** How publicly available information can support OSINT activities.
 6. **Zenmap:** How to identify active devices on an authorised network.
@@ -195,7 +163,7 @@ GitHub: https://github.com/Favour-vwede
 | Week | 02 |
 | Batch | B084 |
 | Project | Footprinting and Network Scanning |
-| Repository | GitHub |
+
 
 ---
 
