@@ -65,13 +65,13 @@ I gained a better understanding of how different tools collect different types o
 
 <!-- Add your screenshots below -->
 
-![Wawoof Results](screenshots/PM1/KALI-WAW00F.png)
+![wawoof Results](KALI-WAW00F.png)
 
-![WhatWeb Results](screenshots/PM1/whatweb.png)
+![WhatWeb Results](/KALI-WHATWEB.png)
 
-![Nslookup Results](screenshots/PM1/nslookup.png)
+![Nslookup Results](KALI-NS-LOOKUP.png)
 
-![DNSRecon Results](screenshots/PM1/dnsrecon.png)
+
 
 ---
 
@@ -91,7 +91,7 @@ I learned how Maltego helps organise gathered information and makes it easier to
 <!-- Add your screenshots below -->
 
 
-![Maltego Graph](screenshots/PM3/.MALTE-GO.png)
+![Maltego Graph](MALTE-GO.png)
 
 ---
 
@@ -104,7 +104,7 @@ The exercise helped me understand how publicly indexed information, such as emai
 **What I learned:**
 
 I gained practical exposure to OSINT and understood why organisations should be aware of the information about their digital assets that is publicly available.
-
+![theHrvester](HARVESTER-KALI.png)
 
 ---
 
@@ -122,7 +122,7 @@ I gained a better understanding of how network scanning helps identify active ho
 
 <!-- Add your screenshots below -->
 
-![Zenmap Scan](screenshots/PM5/N-MAP.png)
+![Zenmap Scan](/N-MAP.png)
 
 
 ---
